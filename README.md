@@ -1,4 +1,4 @@
-# artikel-terbaru-wtosport
+# artikel-terbaru-wtosport.com
 
 - [review game simulasi pc 2026 free](https://wtosport.com/5-review-game-simulasi-pc-2026-free-terbaik-wajib-coba/)
 - [Build Wanwan Tersakit top 1 Global](https://wtosport.com/terbaru-build-wanwan-tersakit-top-1-global-2025-auto-savage/)
